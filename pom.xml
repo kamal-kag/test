@@ -13,21 +13,10 @@
 	<version>0.0.1-SNAPSHOT</version>
 	<name>test</name>
 	<description>Demo project for Spring Boot</description>
-	<url/>
-	<licenses>
-		<license/>
-	</licenses>
-	<developers>
-		<developer/>
-	</developers>
-	<scm>
-		<connection/>
-		<developerConnection/>
-		<tag/>
-		<url/>
-	</scm>
+	<url>https://github.com/kamal-kag/test</url>
 	<properties>
 		<java.version>17</java.version>
+		<maven.compiler.release>17</maven.compiler.release>
 	</properties>
 	<dependencies>
 		<dependency>
@@ -50,5 +39,20 @@
 			</plugin>
 		</plugins>
 	</build>
+
+	<distributionManagement>
+		<repository>
+			<id>github</id>
+			<name>GitHub Packages</name>
+			<url>https://maven.pkg.github.com/kamal-kag/test</url>
+		</repository>
+	</distributionManagement>
+
+	<!-- SCM INFO -->
+	<scm>
+		<connection>scm:git:git://github.com/kamal-kag/test.git</connection>
+		<developerConnection>scm:git:ssh://github.com/kamal-kag/test.git</developerConnection>
+		<url>https://github.com/kamal-kag/test</url>
+	</scm>
 
 </project>
